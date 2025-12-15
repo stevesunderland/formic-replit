@@ -9,13 +9,12 @@ export default function Layout({ children }: { children: React.ReactNode }) {
       <header className="fixed top-0 left-0 right-0 z-50 border-b border-white/10 bg-background/80 backdrop-blur-md">
         <div className="container mx-auto px-6 h-20 flex items-center justify-between">
           <Link href="/">
-            <a className="text-2xl font-bold tracking-tighter flex items-center gap-2">
-              <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" className="text-primary">
-                <path d="M4 4H16L4 28V4Z" fill="currentColor"/>
-                <path d="M18 4H28L22 16H18V4Z" fill="currentColor"/>
-                <path d="M22 18H27L22 28V18Z" fill="currentColor"/>
-              </svg>
-              FORMIC
+            <a className="flex items-center gap-2">
+              <img 
+                src="/formic-logo.png" 
+                alt="Formic Logo" 
+                className="h-8 w-auto object-contain"
+              />
             </a>
           </Link>
           
