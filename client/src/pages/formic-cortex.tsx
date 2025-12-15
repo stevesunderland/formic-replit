@@ -235,7 +235,7 @@ export default function FormicCortex() {
           <div className="border-t border-white/10 pt-12">
             <h4 className="text-sm font-mono uppercase tracking-widest text-muted-foreground mb-6">Find the Formic Solution That’s Right For You:</h4>
             <div className="flex flex-wrap justify-center gap-4 md:gap-8 text-sm font-bold">
-              {["Industrial Palletizing", "Cobot Palletizing", "Case Packing", "AMRs (when ready to launch)"].map((item, i) => (
+              {["Industrial Palletizing", "Cobot Palletizing", "Case Packing"].map((item, i) => (
                 <span key={i} className="flex items-center gap-2 hover:text-primary transition-colors cursor-pointer">
                   <span className="w-1.5 h-1.5 bg-primary rounded-full" />
                   {item}
