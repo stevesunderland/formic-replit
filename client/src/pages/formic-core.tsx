@@ -1,6 +1,6 @@
 import Layout from "@/components/layout";
 import { motion } from "framer-motion";
-import { ArrowRight, Box, Cpu, Eye, Activity, RefreshCw, ShieldCheck, Zap } from "lucide-react";
+import { ArrowRight, Cpu, Eye, Activity, RefreshCw, Zap, CheckCircle2 } from "lucide-react";
 
 export default function FormicCore() {
   const fadeInUp = {
@@ -33,16 +33,16 @@ export default function FormicCore() {
             <div className="inline-flex items-center gap-2 px-3 py-1 border border-primary/30 bg-primary/10 text-primary text-xs font-mono uppercase tracking-wider">
               <Cpu className="w-3 h-3" /> Embedded Robot OS
             </div>
-            <h1 className="text-5xl md:text-7xl font-bold tracking-tight leading-tight">
-              Intelligence at <br />
-              <span className="text-primary">Every Move.</span>
+            <h1 className="text-5xl md:text-6xl font-bold tracking-tight leading-tight">
+              Formic Core: <br />
+              The Operating System for <span className="text-primary">Robot Labor</span>
             </h1>
-            <p className="text-xl text-muted-foreground max-w-lg leading-relaxed">
-              Formic Core is the embedded operating system that powers robot vision, sensing, motion, and real-time coordination across every robot we deploy.
+            <p className="text-lg text-muted-foreground max-w-lg leading-relaxed">
+              Formic Core is the embedded operating system (OS) that powers robot vision, sensing, motion, and real-time coordination across every robot we deploy in your facility. Using AI-generated programs and real-time path optimization, Core makes robots smarter, faster, and more resilient from day one.
             </p>
             <div className="flex flex-wrap gap-4 pt-4">
               <button className="bg-primary text-background px-8 py-4 font-bold hover:bg-white hover:text-background transition-colors uppercase flex items-center gap-2">
-                See Core in Action <ArrowRight className="w-4 h-4" />
+                Let’s Talk Formic Core <ArrowRight className="w-4 h-4" />
               </button>
             </div>
           </motion.div>
@@ -86,9 +86,9 @@ export default function FormicCore() {
       <section className="py-24 bg-background relative">
         <div className="container mx-auto px-6">
           <div className="mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold mb-6">Core unifies how robots see, think, and move.</h2>
+            <h2 className="text-3xl md:text-4xl font-bold mb-6">Formic Core: Intelligence at Every Move</h2>
             <p className="text-muted-foreground text-lg max-w-2xl">
-              Formic robots don’t just repeat tasks; they can adapt in real time. Core enables machines to sense changes, decide on actions, execute precisely, and recover autonomously.
+              Core unifies how robots see, think, and move. Formic robots don’t just repeat tasks; they can adapt in real time.
             </p>
           </div>
 
@@ -105,9 +105,9 @@ export default function FormicCore() {
                 title: "Sense",
                 items: [
                   "Box detection: Vision models for anomaly detection",
-                  "Damage detection: Detects crushed boxes, label/tape failures",
+                  "Damage detection: Detects crushed boxes, label/tape failures, and misalignment",
                   "SKU recognition: Live SKU classification",
-                  "Environmental awareness: Obstacle & human detection"
+                  "Environmental awareness: Accounts for unexpected obstacles and human presence"
                 ]
               },
               {
@@ -115,7 +115,7 @@ export default function FormicCore() {
                 title: "Decide",
                 items: [
                   "Path planning: Programs generated via pre‑deployed simulation",
-                  "Object classification: Vision-based anomaly detection",
+                  "Object classification: Vision-based anomaly detection and error handling",
                   "Error detection: Learns from anomalies",
                   "Task prioritization: Quick changeovers between SKUs"
                 ]
@@ -124,20 +124,20 @@ export default function FormicCore() {
                 icon: Zap,
                 title: "Act",
                 items: [
-                  "Motion control: Robot-agnostic inverse kinematics",
+                  "Motion control: Robot-agnostic inverse kinematics control; real-time commands",
                   "Gripper force: Takes EOAT limitations into account",
-                  "Speed optimization: Reduces cycle time 30-50%",
-                  "Safe human interaction: 1:50 robot:human ratio"
+                  "Speed optimization: Real-time path reoptimization reduces cycle time 30-50%",
+                  "Safe human interaction: Human-guided autonomy, 1:50 robot:human ratio"
                 ]
               },
               {
                 icon: RefreshCw,
                 title: "Recover",
                 items: [
-                  "Autonomous anomaly handling: Detects mis-picks & drops",
-                  "Real-time self-correction: Repositions without pausing",
-                  "Stateful recovery logic: Resumes precisely where left off",
-                  "Minimal human intervention: Automated resets"
+                  "Autonomous anomaly handling: Automatically detects unexpected inputs, mis-picks, dropped cases, misaligned totes, and triggers the right recovery behavior.",
+                  "Real-time self-correction: Repositions, retries, or re-routes without pausing the full cell, keeping cycle time stable even during disruptions.",
+                  "Stateful recovery logic: Maintains context of the task so the robot can resume precisely where it left off instead of restarting the job.",
+                  "Minimal human intervention: Designed for mission-critical uptime with automated resets and error clearing, reducing operator involvement to near zero."
                 ]
               }
             ].map((col, i) => (
@@ -169,18 +169,20 @@ export default function FormicCore() {
       {/* Feature Slider / Standard */}
       <section className="py-24 border-y border-white/10 bg-white/[0.02]">
         <div className="container mx-auto px-6">
-          <div className="grid md:grid-cols-2 gap-16 items-center">
+          <div className="grid md:grid-cols-2 gap-16 items-start">
             <div>
-              <h2 className="text-3xl md:text-4xl font-bold mb-8">
-                The New Standard for <br />
-                <span className="text-primary">AI-Powered Robot OS</span>
+              <h2 className="text-3xl md:text-4xl font-bold mb-4">
+                Formic Core Sets the New Standard for <span className="text-primary">AI-Powered Robot OS</span>
               </h2>
+              <p className="text-lg text-muted-foreground mb-8">
+                Formic Core is built to evolve. Agnostic, adaptive, labor-saving.
+              </p>
               <div className="space-y-8">
                 {[
-                  { title: "Hardware-Agnostic", desc: "Works across robot systems (Fanuc, ABB, Kuka, Doosan) with unified control APIs." },
+                  { title: "Hardware-Agnostic", desc: "Works across robot systems (Fanuc, ABB, Kuka, Doosan) with unified control application program interfaces (APIs)." },
                   { title: "AI Learning", desc: "Vision, motion, and control continuously improve with 450,000+ hours of robot training data." },
                   { title: "Cross-Robot Coordination", desc: "Enables handoffs and fleet-level optimization via Colony 2.0." },
-                  { title: "Self-Tuning", desc: "Real-time path reoptimization and autonomous anomaly recovery reduce downtime by ~70%." }
+                  { title: "Self-Tuning", desc: "Real-time path reoptimization, autonomous anomaly recovery, and AI-generated program updates reduce downtime by ~70%." }
                 ].map((item, i) => (
                   <div key={i} className="border-l-2 border-white/10 pl-6 hover:border-primary transition-colors cursor-default group">
                     <h4 className="font-bold text-lg mb-2 group-hover:text-primary transition-colors">{item.title}</h4>
@@ -192,17 +194,32 @@ export default function FormicCore() {
             
             <div className="bg-gradient-to-br from-white/5 to-transparent border border-white/10 p-8 h-full flex flex-col justify-between">
               <div>
-                <h3 className="font-mono text-primary text-sm uppercase tracking-wider mb-6">Real World Impact</h3>
+                <h3 className="font-mono text-primary text-sm uppercase tracking-wider mb-2">Formic Core on Your Factory Floor — The Real Impact</h3>
+                <ul className="space-y-3 mb-8">
+                   {[
+                     "Automatically detects boxes, misalignment, and product damage",
+                     "Adapts to SKU changes without downtime",
+                     "Recovers from minor errors without human intervention",
+                     "Improves pick accuracy and cycle time over weeks, not months",
+                     "Reduces human oversight per system over time"
+                   ].map((item, i) => (
+                     <li key={i} className="flex items-start gap-2 text-sm text-muted-foreground">
+                        <CheckCircle2 className="w-4 h-4 text-primary shrink-0 mt-0.5" />
+                        {item}
+                     </li>
+                   ))}
+                </ul>
+
                 <div className="space-y-6">
                   {[
                     { label: "Robot Program Generation", old: "7 hrs", new: "5 mins", accent: true },
                     { label: "Fault recovery autonomy", val: ">85% of events" },
                     { label: "Downtime reduction", val: "~70%" },
-                    { label: "Continuous improvement", val: "450k+ hours data" }
+                    { label: "Continuous improvement", val: "450,000+ hours and growing of robot learning data" }
                   ].map((stat, i) => (
                     <div key={i} className="border-b border-white/10 pb-4 last:border-0">
                       <div className="text-xs text-muted-foreground uppercase mb-1">{stat.label}</div>
-                      <div className="text-2xl font-mono">
+                      <div className="text-xl font-mono">
                         {stat.old ? (
                           <span className="flex items-center gap-3">
                             <span className="opacity-50 line-through text-lg">{stat.old}</span> 
@@ -230,18 +247,26 @@ export default function FormicCore() {
       {/* CTA Section */}
       <section className="py-24 text-center">
         <div className="container mx-auto px-6 max-w-4xl">
-          <h2 className="text-4xl md:text-5xl font-bold mb-6">The Robot OS Behind the Future</h2>
+          <h2 className="text-4xl md:text-5xl font-bold mb-6">The Robot OS Behind the Future of End-of-Line Production</h2>
           <p className="text-xl text-muted-foreground mb-10 leading-relaxed">
-            Formic Core unifies sensing, motion, and intelligent adaptation across all deployed Formic robots. 
-            Combined with Cortex and FPI, it forms the operating system for automation.
+            Formic Core unifies sensing, motion, and intelligent adaptation across all deployed Formic robots. With AI-generated programs, real-time path optimization, and vision-guided recovery, Core turns individual machines into a continuously improving workforce. Combined with Cortex and FPI, it forms the operating system for automation, future-proofing factories.
           </p>
-          <div className="flex flex-col md:flex-row items-center justify-center gap-4">
+          <div className="flex flex-col md:flex-row items-center justify-center gap-4 mb-12">
             <button className="bg-primary text-background px-8 py-4 font-bold hover:bg-white hover:text-background transition-colors uppercase w-full md:w-auto">
-              Let's Talk Formic Core
+              Let’s Talk Formic Core
             </button>
-            <button className="bg-transparent border border-white/20 text-foreground px-8 py-4 font-bold hover:bg-white/10 transition-colors uppercase w-full md:w-auto">
-              View Solutions
-            </button>
+          </div>
+          
+          <div className="border-t border-white/10 pt-12">
+            <h4 className="text-sm font-mono uppercase tracking-widest text-muted-foreground mb-6">Find the Formic Solution That’s Right For You:</h4>
+            <div className="flex flex-wrap justify-center gap-4 md:gap-8 text-sm font-bold">
+              {["Industrial Palletizing", "Cobot Palletizing", "Case Packing", "AMRs (when ready to launch)"].map((item, i) => (
+                <span key={i} className="flex items-center gap-2 hover:text-primary transition-colors cursor-pointer">
+                  <span className="w-1.5 h-1.5 bg-primary rounded-full" />
+                  {item}
+                </span>
+              ))}
+            </div>
           </div>
         </div>
       </section>
