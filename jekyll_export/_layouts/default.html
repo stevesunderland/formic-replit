@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page.title | default: "Formic" }}</title>
+  <meta name="description" content="{{ page.description }}">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS (Assuming you have a build process) -->
+  <link rel="stylesheet" href="/assets/css/main.css">
+</head>
+<body class="min-h-screen bg-[#091517] text-[#F0F5F1] flex flex-col font-sans">
+
+  <!-- Header -->
+  <header class="fixed top-0 left-0 right-0 z-50 border-b border-white/10 bg-[#091517]/80 backdrop-blur-md">
+    <div class="container mx-auto px-6 h-20 flex items-center justify-between">
+      <a href="/" class="flex items-center gap-2">
+        <img src="/assets/images/formic-logo.png" alt="Formic Logo" class="h-8 w-auto object-contain">
+      </a>
+      
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+        <a href="/core" class="hover:text-[#FF9100] transition-colors {% if page.url == '/core' %}text-[#FF9100]{% else %}text-[#767D79]{% endif %}">
+          CORE
+        </a>
+        <a href="/cortex" class="hover:text-[#FF9100] transition-colors {% if page.url == '/cortex' %}text-[#FF9100]{% else %}text-[#767D79]{% endif %}">
+          CORTEX
+        </a>
+      </nav>
+
+      <button class="bg-[#FF9100] text-[#091517] px-6 py-2 text-sm font-bold hover:bg-white hover:text-[#091517] transition-colors uppercase">
+        Get a Quote
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="flex-1 pt-20">
+    {{ content }}
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/10 bg-[#091517] py-12 mt-20">
+    <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+      <div class="text-[#767D79] text-sm">
+        &copy; 2025 Formic. All rights reserved.
+      </div>
+      <div class="flex gap-6 text-sm font-medium">
+        <a href="#" class="hover:text-[#FF9100] transition-colors">Privacy</a>
+        <a href="#" class="hover:text-[#FF9100] transition-colors">Terms</a>
+        <a href="#" class="hover:text-[#FF9100] transition-colors">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,260 @@
+---
+layout: default
+title: "Formic Core | Embedded Robot OS"
+description: "Formic Core is the embedded operating system that powers robot vision, sensing, motion, and real-time coordination."
+# DatoCMS Data Mapping (Example)
+hero:
+  tagline: "Embedded Robot OS"
+  headline: "Formic Core: The Operating System for"
+  subheadline: "Formic Core is the embedded operating system (OS) that powers robot vision, sensing, motion, and real-time coordination across every robot we deploy in your facility. Using AI-generated programs and real-time path optimization, Core makes robots smarter, faster, and more resilient from day one."
+  primary_cta: "Let’s Talk Formic Core"
+pillars:
+  - title: "Sense"
+    icon: "eye"
+    items:
+      - "Box detection: Vision models for anomaly detection"
+      - "Damage detection: Detects crushed boxes, label/tape failures, and misalignment"
+      - "SKU recognition: Live SKU classification"
+      - "Environmental awareness: Accounts for unexpected obstacles and human presence"
+  - title: "Decide"
+    icon: "activity"
+    items:
+      - "Path planning: Programs generated via pre‑deployed simulation"
+      - "Object classification: Vision-based anomaly detection and error handling"
+      - "Error detection: Learns from anomalies"
+      - "Task prioritization: Quick changeovers between SKUs"
+  - title: "Act"
+    icon: "zap"
+    items:
+      - "Motion control: Robot-agnostic inverse kinematics control; real-time commands"
+      - "Gripper force: Takes EOAT limitations into account"
+      - "Speed optimization: Real-time path reoptimization reduces cycle time 30-50%"
+      - "Safe human interaction: Human-guided autonomy, 1:50 robot:human ratio"
+  - title: "Recover"
+    icon: "refresh-cw"
+    items:
+      - "Autonomous anomaly handling: Automatically detects unexpected inputs, mis-picks, dropped cases, misaligned totes, and triggers the right recovery behavior."
+      - "Real-time self-correction: Repositions, retries, or re-routes without pausing the full cell, keeping cycle time stable even during disruptions."
+      - "Stateful recovery logic: Maintains context of the task so the robot can resume precisely where it left off instead of restarting the job."
+      - "Minimal human intervention: Designed for mission-critical uptime with automated resets and error clearing, reducing operator involvement to near zero."
+impact:
+  headline: "Formic Core Sets the New Standard for"
+  subheadline: "Formic Core is built to evolve. Agnostic, adaptive, labor-saving."
+  features:
+    - title: "Hardware-Agnostic" 
+      description: "Works across robot systems (Fanuc, ABB, Kuka, Doosan) with unified control application program interfaces (APIs)."
+    - title: "AI Learning" 
+      description: "Vision, motion, and control continuously improve with 450,000+ hours of robot training data."
+    - title: "Cross-Robot Coordination" 
+      description: "Enables handoffs and fleet-level optimization via Colony 2.0."
+    - title: "Self-Tuning" 
+      description: "Real-time path reoptimization, autonomous anomaly recovery, and AI-generated program updates reduce downtime by ~70%."
+  stats_headline: "Formic Core on Your Factory Floor — The Real Impact"
+  stats_list:
+    - "Automatically detects boxes, misalignment, and product damage"
+    - "Adapts to SKU changes without downtime"
+    - "Recovers from minor errors without human intervention"
+    - "Improves pick accuracy and cycle time over weeks, not months"
+    - "Reduces human oversight per system over time"
+  stats_data:
+    - label: "Robot Program Generation"
+      old_value: "7 hrs"
+      new_value: "5 mins"
+      is_accent: true
+    - label: "Fault recovery autonomy"
+      value: ">85% of events"
+    - label: "Downtime reduction"
+      value: "~70%"
+    - label: "Continuous improvement"
+      value: "450,000+ hours and growing of robot learning data"
+  quote: "\"The longer Core runs, the better your robots perform on your production line.\""
+cta:
+  headline: "The Robot OS Behind the Future of End-of-Line Production"
+  description: "Formic Core unifies sensing, motion, and intelligent adaptation across all deployed Formic robots. With AI-generated programs, real-time path optimization, and vision-guided recovery, Core turns individual machines into a continuously improving workforce. Combined with Cortex and FPI, it forms the operating system for automation, future-proofing factories."
+  button_text: "Let’s Talk Formic Core"
+---
+
+<!-- Hero Section -->
+<section class="relative min-h-[80vh] flex items-center justify-center overflow-hidden border-b border-white/10">
+  <div class="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,145,0,0.1)_0%,transparent_70%)]"></div>
+  
+  <div class="container mx-auto px-6 relative z-10 grid md:grid-cols-2 gap-12 items-center">
+    <div class="space-y-6">
+      <div class="inline-flex items-center gap-2 px-3 py-1 border border-[#FF9100]/30 bg-[#FF9100]/10 text-[#FF9100] text-xs font-mono uppercase tracking-wider">
+        <!-- SVG Icon Placeholder -->
+        <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-3 h-3"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></svg> 
+        {{ page.hero.tagline }}
+      </div>
+      <h1 class="text-5xl md:text-6xl font-bold tracking-tight leading-tight">
+        {{ page.hero.headline }} <br />
+        <span class="text-[#FF9100]">Robot Labor</span>
+      </h1>
+      <p class="text-lg text-[#767D79] max-w-lg leading-relaxed">
+        {{ page.hero.subheadline }}
+      </p>
+      <div class="flex flex-wrap gap-4 pt-4">
+        <button class="bg-[#FF9100] text-[#091517] px-8 py-4 font-bold hover:bg-white hover:text-[#091517] transition-colors uppercase flex items-center gap-2">
+          {{ page.hero.primary_cta }} 
+          <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="relative">
+      <div class="aspect-square bg-white/5 border border-white/10 relative overflow-hidden group">
+         <!-- Abstract representation of the OS -->
+         <div class="absolute inset-0 flex items-center justify-center">
+            <div class="w-64 h-64 border border-[#FF9100]/20 rounded-full animate-pulse flex items-center justify-center">
+              <div class="w-48 h-48 border border-[#FF9100]/40 rounded-full flex items-center justify-center">
+                <div class="w-32 h-32 bg-[#FF9100]/10 rounded-full flex items-center justify-center backdrop-blur-sm border border-[#FF9100]">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-12 h-12 text-[#FF9100]"><rect width="16" height="16" x="4" y="4" rx="2"/><rect width="6" height="6" x="9" y="9" rx="1"/><path d="M15 2v2"/><path d="M15 20v2"/><path d="M2 15h2"/><path d="M2 9h2"/><path d="M20 15h2"/><path d="M20 9h2"/><path d="M9 2v2"/><path d="M9 20v2"/></svg>
+                </div>
+              </div>
+            </div>
+         </div>
+         
+         <!-- Data points -->
+         <div class="absolute top-10 right-10 bg-black/80 border border-white/20 p-4 backdrop-blur-md text-xs font-mono">
+           <div class="text-[#FF9100] mb-1">SYSTEM STATUS</div>
+           <div class="flex justify-between gap-4"><span>UPTIME</span> <span>99.9%</span></div>
+           <div class="flex justify-between gap-4"><span>LATENCY</span> <span>12ms</span></div>
+         </div>
+
+         <div class="absolute bottom-10 left-10 bg-black/80 border border-white/20 p-4 backdrop-blur-md text-xs font-mono">
+           <div class="text-[#FF9100] mb-1">ACTIVE PROCESSES</div>
+           <div class="flex items-center gap-2"><div class="w-2 h-2 bg-green-500 rounded-full"></div> VISION MODEL</div>
+           <div class="flex items-center gap-2"><div class="w-2 h-2 bg-green-500 rounded-full"></div> PATH PLANNING</div>
+         </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- The 4 Pillars Section -->
+<section class="py-24 bg-[#091517] relative">
+  <div class="container mx-auto px-6">
+    <div class="mb-16">
+      <h2 class="text-3xl md:text-4xl font-bold mb-6">Formic Core: Intelligence at Every Move</h2>
+      <p class="text-[#767D79] text-lg max-w-2xl">
+        Core unifies how robots see, think, and move. Formic robots don’t just repeat tasks; they can adapt in real time.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-px bg-white/10 border border-white/10">
+      {% for pillar in page.pillars %}
+      <div class="bg-[#091517] p-8 group hover:bg-white/5 transition-colors">
+        <div class="w-12 h-12 bg-[#FF9100]/10 flex items-center justify-center mb-6 text-[#FF9100] group-hover:scale-110 transition-transform duration-300">
+           <!-- Ideally use an include for icons based on pillar.icon -->
+           <span class="font-mono text-xl">{{ forloop.index }}</span>
+        </div>
+        <h3 class="text-xl font-bold mb-6 flex items-center gap-3">
+          <span class="text-[#FF9100] font-mono text-sm">0{{ forloop.index }}.</span> {{ pillar.title }}
+        </h3>
+        <ul class="space-y-4">
+          {% for item in pillar.items %}
+          <li class="text-sm text-[#767D79] flex items-start gap-3">
+            <div class="w-1 h-1 bg-white/20 mt-2 shrink-0"></div>
+            {{ item }}
+          </li>
+          {% endfor %}
+        </ul>
+      </div>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+
+<!-- Feature Slider / Standard -->
+<section class="py-24 border-y border-white/10 bg-white/[0.02]">
+  <div class="container mx-auto px-6">
+    <div class="grid md:grid-cols-2 gap-16 items-start">
+      <div>
+        <h2 class="text-3xl md:text-4xl font-bold mb-4">
+          {{ page.impact.headline }} <span class="text-[#FF9100]">AI-Powered Robot OS</span>
+        </h2>
+        <p class="text-lg text-[#767D79] mb-8">
+          {{ page.impact.subheadline }}
+        </p>
+        <div class="space-y-8">
+          {% for item in page.impact.features %}
+          <div class="border-l-2 border-white/10 pl-6 hover:border-[#FF9100] transition-colors cursor-default group">
+            <h4 class="font-bold text-lg mb-2 group-hover:text-[#FF9100] transition-colors">{{ item.title }}</h4>
+            <p class="text-[#767D79]">{{ item.description }}</p>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+      
+      <div class="bg-gradient-to-br from-white/5 to-transparent border border-white/10 p-8 h-full flex flex-col justify-between">
+        <div>
+          <h3 class="font-mono text-[#FF9100] text-sm uppercase tracking-wider mb-2">{{ page.impact.stats_headline }}</h3>
+          <ul class="space-y-3 mb-8">
+             {% for item in page.impact.stats_list %}
+             <li class="flex items-start gap-2 text-sm text-[#767D79]">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-[#FF9100] shrink-0 mt-0.5"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+                {{ item }}
+             </li>
+             {% endfor %}
+          </ul>
+
+          <div class="space-y-6">
+            {% for stat in page.impact.stats_data %}
+            <div class="border-b border-white/10 pb-4 last:border-0">
+              <div class="text-xs text-[#767D79] uppercase mb-1">{{ stat.label }}</div>
+              <div class="text-xl font-mono">
+                {% if stat.old_value %}
+                  <span class="flex items-center gap-3">
+                    <span class="opacity-50 line-through text-lg">{{ stat.old_value }}</span> 
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-4 h-4 text-[#FF9100]"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    <span class="text-[#FF9100]">{{ stat.new_value }}</span>
+                  </span>
+                {% else %}
+                  <span class="text-[#F0F5F1]">{{ stat.value }}</span>
+                {% endif %}
+              </div>
+            </div>
+            {% endfor %}
+          </div>
+        </div>
+        <div class="mt-8 pt-6 border-t border-white/10">
+          <p class="text-sm italic text-[#767D79]">
+            {{ page.impact.quote }}
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="py-24 text-center">
+  <div class="container mx-auto px-6 max-w-4xl">
+    <h2 class="text-4xl md:text-5xl font-bold mb-6">{{ page.cta.headline }}</h2>
+    <p class="text-xl text-[#767D79] mb-10 leading-relaxed">
+      {{ page.cta.description }}
+    </p>
+    <div class="flex flex-col md:flex-row items-center justify-center gap-4 mb-12">
+      <button class="bg-[#FF9100] text-[#091517] px-8 py-4 font-bold hover:bg-white hover:text-[#091517] transition-colors uppercase w-full md:w-auto">
+        {{ page.cta.button_text }}
+      </button>
+    </div>
+    
+    <div class="border-t border-white/10 pt-12">
+      <h4 class="text-sm font-mono uppercase tracking-widest text-[#767D79] mb-6">Find the Formic Solution That’s Right For You:</h4>
+      <div class="flex flex-wrap justify-center gap-4 md:gap-8 text-sm font-bold">
+        <span class="flex items-center gap-2 hover:text-[#FF9100] transition-colors cursor-pointer">
+          <span class="w-1.5 h-1.5 bg-[#FF9100] rounded-full"></span>
+          Industrial Palletizing
+        </span>
+        <span class="flex items-center gap-2 hover:text-[#FF9100] transition-colors cursor-pointer">
+          <span class="w-1.5 h-1.5 bg-[#FF9100] rounded-full"></span>
+          Cobot Palletizing
+        </span>
+        <span class="flex items-center gap-2 hover:text-[#FF9100] transition-colors cursor-pointer">
+          <span class="w-1.5 h-1.5 bg-[#FF9100] rounded-full"></span>
+          Case Packing
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
